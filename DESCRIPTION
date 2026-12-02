@@ -9,10 +9,6 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Maintainer: c(
-    person(
-      "Elso", "Coda",
-      email = "elsocoda204@gmail.com"))
 Description: Germel is a practice package containing functions designed to facilitate the use of germination analysis packages such as GerminaR and drcte with data collected from wild seeds.
     There is currently only one function (Wildlong) which converts germination count data stored in wide format to long grouped format.
     This is my first R package.
