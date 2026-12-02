@@ -1,6 +1,7 @@
 #' Wildlong
-#' This function transforms a dataframe of germination count data from WIDE to LONG GROUPED while maintaining individual total seed counts for each dish/replicate.
-#' ie. An assay containing three replicates of 50 seeds each, but with significant variation in the numbers of seeds containing a viable embryo, may include the total of viable seeds per replicate.
+#'
+#' @details This function transforms a dataframe of germination count data from WIDE to LONG GROUPED while maintaining individual total seed counts for each dish/replicate.
+#' @details ie. An assay containing three replicates of 50 seeds each, but with significant variation in the numbers of seeds containing a viable embryo, may include the total of viable seeds per replicate.
 
 #' @details WIDE data must be formatted as predictor variables/total seed count per dish (titled "seeds")/germination counts per time unit (titled "1", "2", "3", etc)
 #' ie. | temperature | replicate | seeds | 1 | 2 | 3 |
